@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  min-height: 100dvh;
+}
+
+body {
+  margin: 0;
+  background: #f7f3ea;
+  color: #1a1a1a;
+  font-family: "DM Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.leaf-wash {
+  background-color: #f7f3ea;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(31, 122, 77, 0.18), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 100% 100%, rgba(196, 163, 90, 0.16), transparent 50%);
+}
+
+.tap {
+  min-height: 52px;
+  min-width: 52px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
